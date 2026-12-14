@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.caja-color-1 {
+  display: grid;
+  height: 500px;
+  border: 1px solid #fff;
+}
+.caja-color-2 {
+  display: grid;
+  align-items: center;
+  min-height: 300px;
+  border: 1px solid #fff;
+}
+
+/* Modificar únicamente el botón */
+.caja-color-2 button {
+    width: 200px;
+    justify-self: center;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.caja-color-1 {
+  background-color: #d7d8d8;
+}
+
+.caja-color-2 {
+  background-color: #a9dfb4;
+}
+
+h2 {
+  margin: 0;
+}
+
+/* Cambia el color al pasar el cursor por el botón. */
+.ejemplo:hover {
+  color: #fff;
+  background-color: #1e5930;
+  border-color: #1e5930;
+}
+
+/* Marca el botón al navegar con la tecla Tab. */
+.ejemplo:focus-visible {
+  outline: 3px solid #143c20;
+  outline-offset: 4px;
+}
+
+/* Desplaza el botón mientras está presionado. */
+.ejemplo:active {
+  transform: translateY(2px);
+}
+
+/* Aplica otro verde a las cajas 1, 4, 7, 10 y 13. */
+.caja-color-2:nth-of-type(3n + 1) {
+  background-color: #138a27;
+}
+
+.zonic {
+  position: relative;
+  animation: puesta-escena 5s infinite;
+}
+
+@keyframes puesta-escena {
+  from {left: 0px;}
+  to {left: 1300px;}
+}
+
+.zonic2 {
+  width: 80px;
+  height: 80px;
+  position: relative;
+  animation: arcos 5s infinite;
+}
+
+@keyframes arcos {
+  25%  {left: 20px; bottom: 1px;}
+  50%  {left: 200px; bottom: 140px;}
+  75%  {left: 250px; bottom: 10px;}
+  100% {left: 250px; bottom: 2px;}
+}
+
+.fondo-sonic {
+  background-image: url("../img/fondosonic.gif");
+  min-height: 300px;
+}
